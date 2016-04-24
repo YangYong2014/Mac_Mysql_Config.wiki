@@ -1,7 +1,7 @@
-
+* 
 cd /usr/local/mysql
 
-### 启动
+* 启动
 sudo support-files/mysql.server start
 
 ### 重启
