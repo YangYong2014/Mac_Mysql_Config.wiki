@@ -1,14 +1,14 @@
 
 cd /usr/local/mysql
 
-#＃＃ 启动
+### 启动
 sudo support-files/mysql.server start
 
-#＃＃ 重启
+### 重启
 sudo support-files/mysql.server restart
 
-#＃＃ 停止
+### 停止
 sudo support-files/mysql.server stop
 
-#＃＃ 检查 MySQL 运行状态
+### 检查 MySQL 运行状态
 sudo support-files/mysql.server status
