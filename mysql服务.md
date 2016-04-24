@@ -1,4 +1,4 @@
-＃服务
+#服务
 cd /usr/local/mysql
 sudo support-files/mysql.server status
 1. 启动 
