@@ -1,11 +1,11 @@
-#服务
-1. cd /usr/local/mysql
+#Service
+1.path cd /usr/local/mysql
 sudo support-files/mysql.server status
-2. 启动 
+2. start
 sudo support-files/mysql.server start
-3. 重启
+3. restart
 sudo support-files/mysql.server restart
-4. 停止
+4. stop
 sudo support-files/mysql.server stop
-5. 状态
+5. status
 sudo support-files/mysql.server status
