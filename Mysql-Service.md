@@ -1,5 +1,5 @@
 #Service
-1.path cd /usr/local/mysql
+1. path cd /usr/local/mysql
 sudo support-files/mysql.server status
 2. start
 sudo support-files/mysql.server start
