@@ -12,10 +12,10 @@ sudo support-files/mysql.server status
 
 # 主从库
 
-## 主库：
+## 主库
 1. 查看状态 show master status file 和 position
 
-## 从库：
+## 从库
 1. stop slave
 2. change master to master_host = '192.168.1.1', master_user = 'test', master_port=3306, master_password='admin', 
    master_log_file = 'mysql-bin.000008', master_log_pos=55239480;
