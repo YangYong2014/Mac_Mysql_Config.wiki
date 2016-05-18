@@ -14,6 +14,7 @@ sudo support-files/mysql.server status
 
 ## 主库：
 1. 查看状态 show master status file 和 position
+
 ## 从库：
 1. stop slave
 2. change master to master_host = '192.168.1.1', master_user = 'test', master_port=3306, master_password='admin', 
